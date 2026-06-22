@@ -8,12 +8,5 @@ langchain-core
 langchain-community
 langchain-text-splitters
 pydantic
-
-# Slim chromadb - no bundled torch
 chromadb==0.4.24
-
-# CPU-only torch (saves ~2GB)
-torch==2.1.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu
-
-# sentence-transformers after torch
 sentence-transformers
